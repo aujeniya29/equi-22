@@ -3,19 +3,36 @@ title: "Qely de Bihan Braz"
 race: "Irish part bred"
 anneeNaissance: 2026
 sexe: "jument"
-robe: "Isabelle silver"
+robe: "shooty black silver"
 categorie: "Foal"
+niveau: "Éduquée, monté en transport, accepte le licol"
 disciplines:
   - "CSO"
-  - "Hunter"
   - "Dressage"
+  - "Hunter"
+  - "Loisir"
+  - "Attelage"
+  - "Pony-games"
+  - "Élevage"
 prix: "2 500 € HT"
+photoPrincipale: "/vente/qely-41cea225.jpg"
+photos:
+  - "/vente/qely-c83c9a34.jpg"
+  - "/vente/qely-3d371e11.jpg"
 vendu: "Non"
-pere: "Connemara crème aux yeux bleus"
-mere: "Irish cob black silver"
+pere: "Jackpot d'Ile de batz"
+mere: "Bellissima celtic horse's"
 pointsForts:
-  - "Sa belle robe isabelle silver"
-infosComplementaires: "Payable en plusieurs fois jusqu'à son sevrage à 6/8 mois selon votre demande."
+  - "Sa belle robe shooty black silver!!!"
+  - "Elle sera porteuse tout en légèreté grâce aux origines de papa."
+convientA: |-
+  Personne encadrée pour éduquer et débourrer un poulain dans des bonnes conditions. 
+  Élevage
+  Professionnel
+  Personne habituée aux jeunes chevaux
+infosComplementaires: |-
+  Pouliche sevrée et éduquée. Nos tarifs sont tous hors taxes car en fonction de la destination du futur travail de Qely celle -ci pourras être différente.
+  Son tarif reste évolutif a chaque anniversaire et a chaque évolution dans son éducation.
 seoTitle: "Qely de Bihan Braz — pouliche à vendre à Yffiniac | Equi 22"
 seoDescription: "Qely de Bihan Braz, pouliche Irish part bred née en 2026, robe isabelle silver. À vendre au centre équestre Equi 22 à Yffiniac, Côtes-d'Armor."
 ---

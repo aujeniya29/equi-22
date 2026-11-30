@@ -1,5 +1,5 @@
 ---
-title: "Octopus de Bihan Brae"
+title: "Octopus de Bihan Braz"
 race: "OC"
 anneeNaissance: 2024
 sexe: "hongre"

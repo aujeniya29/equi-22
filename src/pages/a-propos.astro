@@ -11,6 +11,7 @@ import Breadcrumb from '../components/Breadcrumb.astro';
 import aProposHero from '../assets/images/hero/a-propos-new.jpg';
 import aurelia from '../assets/images/team/aurelia.jpg';
 import monitrice from '../assets/images/team/monitrice.jpg';
+import jessica from '../assets/images/team/jessica.jpg';
 import gallerieCarrieres1 from '../assets/images/gallery/carrieres-1.jpg';
 import gallerieCarrieres2 from '../assets/images/gallery/carrieres-2.jpg';
 import galleriePaddocks1 from '../assets/images/gallery/paddocks-1.jpg';
@@ -27,7 +28,7 @@ interface Instructor {
   firstName: string;
   role: string;
   personality: string;
-  philosophy: string;
+  philosophy?: string;
   qualifications: string;
   imageSrc?: ImageMetadata;
   imageAlt: string;
@@ -51,6 +52,14 @@ const instructors: Instructor[] = [
     qualifications: 'BPJEPS Équitation',
     imageSrc: monitrice,
     imageAlt: 'Inès, monitrice du centre équestre Équi 22',
+  },
+  {
+    firstName: 'Jessica',
+    role: 'Animatrice · Renfort',
+    personality: "Douce et patiente, Jessica vient renforcer l'équipe en attendant l'arrivée d'une nouvelle recrue.",
+    qualifications: "AE (Animateur d'Équitation)",
+    imageSrc: jessica,
+    imageAlt: "Jessica, animatrice d'équitation, aux côtés d'une jeune cavalière en carrière au centre équestre Équi 22",
   },
 ];
 
@@ -185,7 +194,7 @@ const galleryZones: GalleryZone[] = [
       <h2 class="text-2xl lg:text-3xl font-serif text-base-content mb-10 text-center">
         Notre équipe
       </h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {instructors.map((instructor) => (
           <article class="bg-base-100 rounded-xl overflow-hidden shadow-sm">
             <div class="aspect-[3/2] overflow-hidden">
@@ -210,10 +219,12 @@ const galleryZones: GalleryZone[] = [
                 </p>
               </div>
               <p class="text-base-content/80 italic">{instructor.personality}</p>
-              <blockquote class="border-l-4 border-secondary pl-4 text-base-content/70 text-sm leading-relaxed">
-                {instructor.philosophy}
-                <cite class="block text-xs mt-1 not-italic opacity-60">— {instructor.firstName}</cite>
-              </blockquote>
+              {instructor.philosophy && (
+                <blockquote class="border-l-4 border-secondary pl-4 text-base-content/70 text-sm leading-relaxed">
+                  {instructor.philosophy}
+                  <cite class="block text-xs mt-1 not-italic opacity-60">— {instructor.firstName}</cite>
+                </blockquote>
+              )}
               <div class="mt-1 flex flex-col gap-2">
                 {(() => {
                   const [diplomasPart, experience] = instructor.qualifications.split('—').map(s => s.trim());

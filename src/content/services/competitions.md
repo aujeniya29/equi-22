@@ -136,4 +136,6 @@ Les concours à venir sont annoncés sur <a href="https://www.facebook.com/equi2
 
 Ce que nos compétiteurs retiennent souvent, ce n'est pas leur classement — c'est le trajet en van avec leurs amis, l'adrénaline du paddock de détente, et le café chaud après le passage en piste. La compétition est une façon de vivre l'équitation autrement, en équipe, dans une ambiance que seuls ceux qui l'ont vécu peuvent vraiment décrire.
 
+Et pour ceux qui vont le plus loin : nos cavaliers qualifiés partent chaque année au **Championnat de France à Lamotte-Beuvron**. Ce séjour est financé en partie par l'[Association des Cavaliers d'Équi 22](/a-propos#association), grâce à ses bénévoles et à ses adhérents.
+
 Envie de tenter l'aventure ? Parlez-en à votre monitrice, ou [envoyez-nous un message](/contact).

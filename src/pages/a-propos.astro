@@ -4,6 +4,7 @@ import { Image, Picture } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
 import { business } from '../data/business';
+import { aceHelloAssoUrl, aceVideoUrl } from '../data/ace';
 import GoogleReviews from '../components/GoogleReviews.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 
@@ -323,18 +324,64 @@ const galleryZones: GalleryZone[] = [
   </section>
 
   <!-- ACE -->
-  <section class="py-12 lg:py-16 bg-base-200">
+  <section id="association" class="py-12 lg:py-16 bg-base-200 scroll-mt-20">
     <div class="max-w-4xl mx-auto px-4">
       <h2 class="text-2xl lg:text-3xl font-serif text-base-content mb-4">
-        L'Association des Cavaliers (ACE)
+        L'Association des Cavaliers d'Équi 22 (ACE)
       </h2>
-      <div class="space-y-4 text-base-content/80 text-lg leading-relaxed mb-8">
-        <p>
-          L'ACE rassemble les cavaliers et les familles du centre autour de la vie associative
-          du club : sorties, événements, échanges. Adhérer, c'est s'impliquer dans la communauté
-          équestre d'Équi 22 et contribuer à son dynamisme.
-        </p>
+      <p class="text-base-content/80 text-lg leading-relaxed mb-8">
+        Une équipe de bénévoles, parents et cavaliers, qui fait vivre le club au quotidien.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+        <div>
+          <h3 class="font-serif text-xl text-base-content mb-3">À quoi sert l'association&nbsp;?</h3>
+          <ul class="space-y-2 text-base-content/80 leading-relaxed list-disc pl-5">
+            <li>Améliorer le confort des cavaliers et de tout le public du centre équestre.</li>
+            <li>
+              Financer en partie le séjour annuel de nos cavaliers qualifiés au
+              <strong>Championnat de France à Lamotte-Beuvron</strong>.
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-serif text-xl text-base-content mb-3">Ce qu'elle organise</h3>
+          <ul class="space-y-2 text-base-content/80 leading-relaxed list-disc pl-5">
+            <li>Une présence à chaque événement d'Équi 22</li>
+            <li>Des balades avec les écoles</li>
+            <li>Tombolas, photos, goûters… et bien d'autres choses&nbsp;!</li>
+          </ul>
+        </div>
       </div>
+
+      <div class="rounded-2xl bg-base-100 border border-base-300 p-6 mb-6">
+        <h3 class="font-serif text-xl text-base-content mb-2">Adhérer</h3>
+        <p class="text-base-content/80 leading-relaxed mb-4">
+          <strong>10&nbsp;€ par an pour toute la famille</strong>&nbsp;: une seule adhésion suffit,
+          indiquez simplement les noms et prénoms de chaque personne. Paiement en ligne sur
+          HelloAsso, ou auprès de l'un des membres de l'association.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a
+            href={aceHelloAssoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary min-h-[44px]"
+          >
+            Adhérer sur HelloAsso
+          </a>
+          <a
+            href={aceVideoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline min-h-[44px]"
+          >
+            Voir la vidéo de présentation
+          </a>
+        </div>
+      </div>
+
+      <p class="text-sm text-base-content/60 mb-3">Vous préférez le papier&nbsp;?</p>
       <a
         href={`/documents/${encodeURIComponent('bulletin_adhesion_ACE22.pdf')}`}
         download="bulletin_adhesion_ACE22.pdf"

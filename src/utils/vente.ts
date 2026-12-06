@@ -88,3 +88,22 @@ export function seoDescription(horse: Horse): string {
   parts.push("À vendre au centre équestre Equi 22 à Yffiniac, Côtes-d'Armor.");
   return parts.join(' ');
 }
+
+// La cliente saisit le prix librement depuis /gestion (« 3500HT », « 1200€ HT »,
+// « 10 000 € HT », « 1500 »…). On l'affiche toujours au même format :
+// « 3 500 € HT ». Hors taxes par défaut (TVA selon la destination), sauf si
+// « TTC » est écrit. Tout ce qui n'est pas un simple montant (« Prix sur
+// demande », « entre 1000 et 1500 »…) est affiché tel quel.
+const PRIX_SIMPLE = /^\s*\d[\d\s  .]*(?:€|euros?)?\s*(?:HT|TTC)?\s*(?:€|euros?)?\s*$/i;
+
+export function prixMontant(prix: string): number | undefined {
+  if (!PRIX_SIMPLE.test(prix)) return undefined;
+  const n = Number(prix.replace(/[^\d]/g, ''));
+  return n > 0 ? n : undefined;
+}
+
+export function prixLabel(prix: string): string {
+  const n = prixMontant(prix);
+  if (n === undefined) return prix.trim();
+  return `${n.toLocaleString('fr-FR')} € ${/ttc/i.test(prix) ? 'TTC' : 'HT'}`;
+}

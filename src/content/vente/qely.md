@@ -5,7 +5,7 @@ anneeNaissance: 2026
 sexe: "jument"
 robe: "shooty black silver"
 categorie: "Foal"
-niveau: "Éduquée, monté en transport, accepte le licol"
+niveau: "Éduquée, monte en transport, accepte le licol"
 disciplines:
   - "CSO"
   - "Dressage"
@@ -31,10 +31,10 @@ convientA: |-
   Professionnel
   Personne habituée aux jeunes chevaux
 infosComplementaires: |-
-  Pouliche sevrée et éduquée. Nos tarifs sont tous hors taxes car en fonction de la destination du futur travail de Qely celle -ci pourras être différente.
-  Son tarif reste évolutif a chaque anniversaire et a chaque évolution dans son éducation.
+  Pouliche sevrée et éduquée. Nos tarifs sont tous hors taxes car en fonction de la destination du futur travail de Qely celle-ci pourra être différente.
+  Son tarif reste évolutif à chaque anniversaire et à chaque évolution dans son éducation.
 seoTitle: "Qely de Bihan Braz — pouliche à vendre à Yffiniac | Equi 22"
-seoDescription: "Qely de Bihan Braz, pouliche Irish part bred née en 2026, robe isabelle silver. À vendre au centre équestre Equi 22 à Yffiniac, Côtes-d'Armor."
+seoDescription: "Qely de Bihan Braz, pouliche Irish part bred née en 2026, robe shooty black silver. À vendre au centre équestre Equi 22 à Yffiniac, Côtes-d'Armor."
 ---
 
 Qely de Bihan Braz est née le 12 mars 2026 et toisera environ 1,45 m. Un joli mélange entre une mère Irish cob black silver et un papa Connemara crème aux yeux bleus.

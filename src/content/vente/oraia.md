@@ -6,7 +6,7 @@ sexe: "jument"
 robe: "Léopard"
 taille: "entre 155/165"
 categorie: "2 ans"
-niveau: "Bien manipulée, monte en transport accepte le licol"
+niveau: "Bien manipulée, monte en transport, accepte le licol"
 disciplines:
   - "CSO"
   - "Dressage"
@@ -26,7 +26,7 @@ pere: "Danu Af Sydgaad (Knabstrupper)"
 mere: "Une Fleur De Vie"
 pereDeMere: "Quack (AA)"
 pointsForts:
-  - "Robe origine"
+  - "Robe originale"
   - "Physique parfait"
   - "Super caractère"
 convientA: |-

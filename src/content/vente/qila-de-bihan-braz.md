@@ -6,7 +6,7 @@ sexe: "jument"
 robe: "isabelle"
 taille: "environ 160cm"
 categorie: "pouliche isabelle"
-niveau: "Très bien manipulée et facile a vivre"
+niveau: "Très bien manipulée et facile à vivre"
 disciplines:
   - "CSO"
   - "Dressage"
@@ -27,12 +27,12 @@ mere: "Biscotte 84"
 pointsForts:
   - "Une belle robe isabelle fumée"
   - "Sera porteuse"
-  - "Gentillesse extrème"
+  - "Gentillesse extrême"
 convientA: |-
   Toute personne voulant créer une belle relation avec une pouliche exceptionnelle!! 
   Un accompagnement adapté reste conseillé pour le débourrage et certains apprentissages.
-infosComplementaires: "Prix évolutif a chaque anniversaire et selon l'évolution de ses apprentissages"
+infosComplementaires: "Prix évolutif à chaque anniversaire et selon l'évolution de ses apprentissages"
 ---
 
-Une pouliche d'une douceur et d'une gentillesse extraordinaire!!! Une pouliche qui a a peine un mois se laissait mettre le licol sur la tête allonger au sol😍.
-C'est une boule d'amour a ne pas louper!!!
+Une pouliche d'une douceur et d'une gentillesse extraordinaires!!! Une pouliche qui, à peine âgée d'un mois, se laissait mettre le licol sur la tête allongée au sol😍.
+C'est une boule d'amour à ne pas louper!!!

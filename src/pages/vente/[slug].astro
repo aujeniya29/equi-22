@@ -4,7 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import HorseGallery from '../../components/HorseGallery.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import { business } from '../../data/business';
-import { ageLabel, resolveAllVentePhotos, seoDescription, seoTitle, sexeLabels } from '../../utils/vente';
+import { ageLabel, prixLabel, prixMontant, resolveAllVentePhotos, seoDescription, seoTitle, sexeLabels } from '../../utils/vente';
 
 export async function getStaticPaths() {
   const horses = await getCollection('vente');
@@ -38,7 +38,8 @@ const paragraphs = (text: string) =>
 
 // WhatsApp message pre-filled with horse name
 const whatsappNumber = business.whatsapp.replace(/[^\d]/g, '');
-const whatsappMessage = `Bonjour, je suis intéressé(e) par ${title} (${race}, ${prix}). Pourriez-vous me donner plus d'informations et convenir d'une visite ?`;
+const prixAffiche = prixLabel(prix);
+const whatsappMessage = `Bonjour, je suis intéressé(e) par ${title} (${race}, ${prixAffiche}). Pourriez-vous me donner plus d'informations et convenir d'une visite ?`;
 const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 const phoneUrl = `tel:${business.phone.replace(/\s/g, '')}`;
 
@@ -52,9 +53,10 @@ const canonicalUrl = new URL(
   siteHref
 ).href;
 
-// « 10 000 € HT » → « 10000 ». Les prix affichés sont hors taxes (TVA variable
-// selon la destination de l'acheteur), d'où valueAddedTaxIncluded: false.
-const priceNumeric = prix.replace(/[^\d]/g, '');
+// « 10 000 € HT » → 10000. Prix hors taxes sauf mention « TTC » (TVA variable
+// selon la destination de l'acheteur).
+const priceNumeric = prixMontant(prix);
+const priceTtc = /ttc/i.test(prix);
 
 const productSchema = {
   '@context': 'https://schema.org',
@@ -81,7 +83,7 @@ const productSchema = {
     url: canonicalUrl,
     // « Prix sur demande » : pas de prix chiffré, on n'en invente pas.
     ...(priceNumeric
-      ? { price: priceNumeric, priceCurrency: 'EUR', valueAddedTaxIncluded: false }
+      ? { price: String(priceNumeric), priceCurrency: 'EUR', valueAddedTaxIncluded: priceTtc }
       : {}),
     availability: vendu ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
     seller: { '@id': `${siteHref}#organization` },
@@ -153,7 +155,7 @@ const productSchema = {
           <!-- Price -->
           <div>
             <p class={`text-3xl font-bold ${vendu ? 'text-base-content/40 line-through' : 'text-primary'}`}>
-              {prix}
+              {prixAffiche}
             </p>
             {vendu && <p class="text-error font-semibold mt-1">Ce cheval est vendu</p>}
           </div>

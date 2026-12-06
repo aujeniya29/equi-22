@@ -27,10 +27,10 @@ mere: "Heops"
 pointsForts:
   - "Joli"
   - "gentil"
-  - "bouille a bisous"
-convientA: "Toute personne voulant construire une belle relation avec un jeune poulain très attachant. Encadrement conseillé pour les personnes manquant d'expérience avec les jeunes chevaux. Club, élevage autres professionels"
-infosComplementaires: "Tarif evolutif après sa castration en décembre prochain alors ne tardez pas!!!"
+  - "bouille à bisous"
+convientA: "Toute personne voulant construire une belle relation avec un jeune poulain très attachant. Encadrement conseillé pour les personnes manquant d'expérience avec les jeunes chevaux. Club, élevage autres professionnels"
+infosComplementaires: "Tarif évolutif après sa castration en décembre prochain alors ne tardez pas!!!"
 ---
 
-Un poulain super proche de l'humain, espiègle et joueur qui adore les gratouilles!!! La mise du licol est encore un peu compliqué mais il finit par se laisser faire avec un peu de patience. Il a pourtant été éduqués comme les autres mais parfois certains évoluent moins vite... Pour le reste par contre rien a dire, il monte en transport se laisse toucher partout et une fois le licol mis sur la tête il est PARFAIT.
-Encore un peu de travail pour lui mais qui devrait vite se regler
+Un poulain super proche de l'humain, espiègle et joueur qui adore les gratouilles!!! La mise du licol est encore un peu compliquée mais il finit par se laisser faire avec un peu de patience. Il a pourtant été éduqué comme les autres mais parfois certains évoluent moins vite... Pour le reste par contre rien à dire, il monte en transport, se laisse toucher partout et une fois le licol mis sur la tête il est PARFAIT.
+Encore un peu de travail pour lui mais qui devrait vite se régler

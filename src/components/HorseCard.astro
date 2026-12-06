@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
-import { ageLabel, sexeLabels } from '../utils/vente';
+import { ageLabel, prixLabel, sexeLabels } from '../utils/vente';
 
 interface Props {
   horse: CollectionEntry<'vente'>;
@@ -65,7 +65,7 @@ const aspectClass = isPortrait ? 'aspect-[3/4]' : 'aspect-[4/3]';
         <p class="text-sm text-base-content/70">{niveau}</p>
       )}
 
-      <p class="text-primary font-semibold mt-auto pt-2">{prix}</p>
+      <p class="text-primary font-semibold mt-auto pt-2">{prixLabel(prix)}</p>
     </div>
   </a>
 </article>
